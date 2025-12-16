@@ -138,7 +138,7 @@
 
 <div align="center">
   <img width="48%" src="https://github-readme-stats-six-drab-63.vercel.app/api?username=Akiko97&show_icons=true&locale=en&theme=onedark" alt="Akiko97" />
-  <img width="50%" src="https://github-readme-streak-stats.herokuapp.com/?user=Akiko97&theme=onedark" alt="Akiko97" />
+  <img width="50%" src="https://github-readme-streak-stats-i7ysicndv-akiko97s-projects.vercel.app/?user=Akiko97&theme=onedark" alt="Akiko97" />
 </div>
 <div align="center">
   <img width="63%" src="https://github-readme-stats-six-drab-63.vercel.app/api/top-langs?username=Akiko97&show_icons=true&locale=en&layout=compact&theme=onedark&hide=html,java,vue,javascript,svelte,roff,tex" alt="Akiko97" />
