@@ -1,66 +1,71 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./images/profile/night.webp">
-  <source media="(prefers-color-scheme: light)" srcset="./images/profile/day.webp">
-  <img src="./images/profile/day.webp" width="100%" alt="Akiko97 — a cat and a retro computer by a window overlooking the sea">
-</picture>
-
 <p align="center">
-  <a href="https://www.gabzhong.dev/" title="Personal website and portfolio"><strong>Home</strong></a> ·
-  <a href="https://gitlab.com/Akiko97">GitLab</a> ·
-  <a href="https://stackoverflow.com/users/19393409/akiko97">Stack Overflow</a> ·
-  <a href="https://dev.to/akiko97">DEV</a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./images/profile/night.webp">
+    <source media="(prefers-color-scheme: light)" srcset="./images/profile/day.webp">
+    <img src="./images/profile/day.webp" width="100%" alt="Akiko97 — a cat and a retro computer by a window overlooking the sea">
+  </picture>
 </p>
 
-Hi, I’m **Akiko** (あきこ), a full-stack developer and PhD student researching **systems security**. My master’s work focused on **high-performance computing**. I also enjoy reverse engineering.
+<p align="center">
+  Hi, I’m <strong>Akiko</strong> (あきこ), a full-stack developer and PhD student in <strong>systems security</strong>.<br>
+  My master’s research focused on <strong>high-performance computing</strong>. I enjoy reverse engineering.
+</p>
 
-## Selected Rust projects
+<p align="center">
+  <a href="https://www.gabzhong.dev/"><img src="./images/profile/portfolio.svg" alt="Portfolio"></a>&nbsp;<a href="https://gitlab.com/Akiko97"><img src="./images/profile/gitlab.svg" alt="GitLab"></a>
+  <a href="https://stackoverflow.com/users/19393409/akiko97"><img src="./images/profile/stackoverflow.svg" alt="Stack Overflow"></a>&nbsp;<a href="https://dev.to/akiko97"><img src="./images/profile/dev.svg" alt="DEV.to"></a>
+</p>
 
-<img align="left" width="48" src="./images/profile/monitor.svg" alt="">
+<h3 align="center">
+  <img src="./images/profile/stars.svg" alt=""> &nbsp; Rust projects &nbsp; <img src="./images/profile/stars.svg" alt="">
+</h3>
 
-**[PixelAssemblySIMD](https://github.com/Akiko97/simd_asm_code_visualization)** `egui`\
-See how SIMD instructions change registers.
+<p align="center">
+  <a href="https://github.com/Akiko97/simd_asm_code_visualization"><img src="./images/profile/pixel-assembly.svg" width="49%" height="158" alt="PixelAssemblySIMD — Step through SIMD code and watch CPU registers change."></a>
+  <a href="https://github.com/Akiko97/apple_blas_rs"><img src="./images/profile/apple-blas.svg" width="49%" height="158" alt="apple_blas_rs — Call Apple’s BLAS routines with checked Rust bindings."></a>
+  <a href="https://github.com/Akiko97/CubeX"><img src="./images/profile/cubex.svg" width="49%" height="158" alt="CubeX — Route messages between native and Wasm plugins."></a>
+  <a href="https://github.com/Akiko97/brainfuck"><img src="./images/profile/brainfuck.svg" width="49%" height="158" alt="brainfuck — Interpret code or compile it with LLVM or Cranelift."></a>
+</p>
 
-<img align="left" width="48" src="./images/profile/chip.svg" alt="">
+<h3 align="center">
+  <img src="./images/profile/stars.svg" alt=""> &nbsp; Toolkit &nbsp; <img src="./images/profile/stars.svg" alt="">
+</h3>
 
-**[apple_blas_rs](https://github.com/Akiko97/apple_blas_rs)** `FFI`\
-Call Apple’s BLAS with checked Rust bindings.
+<p align="center">
+  <a href="https://www.gabzhong.dev/#skills"><img src="./images/profile/languages.svg" alt="Rust, C, C++, Go, Swift"></a>
+  <a href="https://www.gabzhong.dev/#skills"><img src="./images/profile/tools.svg" alt="OCaml, Python, TypeScript, Linux, Docker"></a>
+</p>
 
-<img align="left" width="48" src="./images/profile/cube.svg" alt="">
-
-**[CubeX](https://github.com/Akiko97/CubeX)** `IPC`\
-Pass messages between native and Wasm plugins.
-
-<img align="left" width="48" src="./images/profile/terminal.svg" alt="">
-
-**[brainfuck](https://github.com/Akiko97/brainfuck)** `JIT`\
-Interpret code or compile it with LLVM or Cranelift.
-
-## My toolkit
+<details align="center">
+  <summary>Full toolkit by category</summary>
+  <br>
 
 <table>
   <tr>
     <th align="left">Languages</th>
-    <td width="100%"><code>Rust</code> <code>C</code> <code>C++</code> <code>Go</code> <code>Swift</code> <code>OCaml</code> <code>Python</code></td>
+    <td align="left" width="100%"><code>Rust</code> <code>C</code> <code>C++</code> <code>Go</code> <code>Swift</code> <code>OCaml</code> <code>Python</code></td>
   </tr>
   <tr>
     <th align="left">Systems</th>
-    <td><code>LLVM</code> <code>Metal</code> <code>Ghidra</code> <code>IDA&nbsp;Pro</code></td>
+    <td align="left"><code>LLVM</code> <code>Metal</code> <code>Ghidra</code> <code>IDA&nbsp;Pro</code></td>
   </tr>
   <tr>
     <th align="left">Web</th>
-    <td><code>TypeScript</code> <code>Vue</code> <code>Svelte</code> <code>Node.js</code> <code>Axum</code> <code>gRPC</code></td>
+    <td align="left"><code>TypeScript</code> <code>Vue</code> <code>Svelte</code> <code>Node.js</code> <code>Axum</code> <code>gRPC</code></td>
   </tr>
   <tr>
     <th align="left">Databases</th>
-    <td><code>PostgreSQL</code> <code>SQLite</code> <code>Redis</code> <code>MongoDB</code></td>
+    <td align="left"><code>PostgreSQL</code> <code>SQLite</code> <code>Redis</code> <code>MongoDB</code></td>
   </tr>
   <tr>
     <th align="left">Platforms</th>
-    <td><code>Linux</code> <code>macOS</code> <code>Docker</code> <code>AWS</code> <code>Azure</code></td>
+    <td align="left"><code>Linux</code> <code>macOS</code> <code>Docker</code> <code>AWS</code> <code>Azure</code></td>
   </tr>
 </table>
 
+</details>
+
 <p align="center">
   <img src="./images/profile/cat.svg" width="88" alt=""><br>
-  I play the flute and guitar, love a good game, and <a href="https://www.gabzhong.dev/#gallery">take photos on my travels</a>.
+  I play the flute and guitar, love a good game, and <a href="https://www.gabzhong.dev/#gallery">photograph my travels</a>.
 </p>

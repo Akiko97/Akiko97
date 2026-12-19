@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="36" viewBox="0 0 134 36">
+  <title>Portfolio</title>
+  <style>
+    svg { --surface: #275fc6; --rim: #204ba1; --fg: white }
+    @media (prefers-color-scheme:dark) {
+      svg { --surface: #3067cf; --rim: #568cee; --fg: #f2f7ff }
+    }
+  </style>
+  <rect x="1.5" y="1.5" width="131" height="33" rx="8" fill="var(--surface)" stroke="var(--rim)"/>
+  <g transform="translate(22 10)" stroke="#fff" fill="none" stroke-width="1.4"><circle cx="8" cy="8" r="7.25"/><ellipse cx="8" cy="8" rx="3.25" ry="7.25"/><path d="M1 8h14"/></g>
+  <text x="82" y="22.4" fill="var(--fg)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13.4" font-weight="600" text-anchor="middle">Portfolio</text>
+</svg>

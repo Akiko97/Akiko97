@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="158" role="img" aria-labelledby="title description">
+  <title id="title">PixelAssemblySIMD</title>
+  <desc id="description">Step through SIMD code and watch CPU registers change.</desc>
+  <style>
+    svg { --base: #deefff; --glow: #aed7ff; --accent: #2458a2; --title: #142340; --text: #344360 }
+    @media (prefers-color-scheme: dark) {
+      svg { --base: #102443; --glow: #1b3967; --accent: #88caff; --title: #f7f9ff; --text: #d2dbed }
+    }
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill: var(--text); font-size: 14px }
+    .name { fill: var(--title); font-size: 21px; letter-spacing: -.55px; font-weight: 700 }
+    .tag { fill: var(--accent); font: bold 10.5px ui-monospace, Menlo, Consolas, monospace; letter-spacing: 1.15px }
+    .compact { display: none }
+    .external { transform: translate(calc(100% - 29px), 18px) }
+    @media (max-width: 364px) {
+      .name { font-size: 18px }
+      .tag { font-size: 10px }
+      .art { transform-origin: 100% 50%; transform: translateX(-118px) scale(.78) }
+      .wide { transform: translateX(-5px) }
+      .sparkles { display: none }
+      .wide text:not(.name,.tag) { font-size: 13px }
+    }
+    @media (max-width: 318px) {
+      .wide { display: none }
+      .compact { display: inline }
+      .name { font-size: clamp(10px, 8.3vw, 16px); letter-spacing: -.3px }
+      text { font-size: clamp(11px, 7.9vw, 13px) }
+    }
+    @media (max-width: 143px) {
+      .external { transform: translate(calc(100% - 20px), 14px) scale(.8) }
+      .compact .star { display: none }
+      .compact .object { transform-origin: 50% 46px; transform: translateX(-33px) scale(.85) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes blink { 50% { opacity: .2 } }
+      .signal { animation: blink 3.6s ease-in-out infinite }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="100%" y2="35%">
+      <stop stop-color="var(--base)" offset="0"/>
+      <stop stop-color="var(--glow)" offset="1"/>
+    </linearGradient>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1" fill="var(--accent)"/>
+    </pattern>
+    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0" offset="20%"/><stop stop-color="white" offset="100%"/></linearGradient>
+    <mask id="mask"><rect width="100%" height="100%" fill="url(#fade)"/></mask>
+    <path id="sparkle" d="M4 0h2v3h1v1h3v2H7v1H6v3H4V7H3V6H0V4h3V3h1z"/>
+    <symbol id="art" viewBox="0 0 64 64" shape-rendering="crispEdges">
+    <path fill="#24294e" d="M10 6h37v2h6v2h4v30h-2v3h-6v4h5v3h4v4h-2v3H6v-6h3v-4h4v-4h-3v-2H7V9h3z"/>
+    <path fill="#7779b7" d="M41 8h6v2h6v2h2v27h-3v2H41z"/>
+    <path fill="#adb0df" d="M40 8h7v2h6v2H40zM13 39h35v7H13z"/>
+    <path fill="#46477e" d="M47 17h2v11h-2zm4 0h2v11h-2zM15 42h31v2H15z"/>
+    <path fill="#fff4dc" d="M10 8h32v2h2v29h-2v2H11v-2H9V10h1z"/>
+    <path fill="#e9c8c0" d="M42 10h2v29h-2v2H11v-2h29v-2h2z"/>
+    <path fill="#9b8eb1" d="M13 12h26v2h2v18h-2v2H13v-2h-2V14h2z"/>
+    <path fill="#182449" d="M14 13h24v2h2v16h-2v1H14v-1h-1V15h1z"/>
+    <path fill="#294577" d="M15 15h23v14H15z"/>
+    <path fill="#68f8d0" d="M16 17h4v3h-4zm6 0h4v3h-4zm6 0h4v3h-4zm6 0h3v3h-3z"/>
+    <path fill="#ffcd7f" d="M16 22h10v2H16zm12 0h9v2h-9z"/>
+    <path fill="#81b9ff" d="M16 26h4v2h-4zm6 0h4v2h-4zm6 0h4v2h-4zm6 0h3v2h-3z"/>
+    <path class="signal" fill="#fffed6" d="M16 17h4v3h-4zm12 9h4v2h-4z"/>
+    <path fill="#a48c99" d="M13 36h11v1H13zm21-1h6v3h-6z"/>
+    <path fill="#17c994" d="M35 35h4v2h-4z"/>
+    <path fill="#fff3db" d="M11 48h34v2h3v2h2v2H8v-2h3z"/>
+    <path fill="#9d97c6" d="M45 48h5v2h4v2h2v2h-6v-2h-2v-2h-3zM8 54h47v1H8z"/>
+    <path fill="#ac91a7" d="M14 49h3v1h-3zm5 0h3v1h-3zm5 0h3v1h-3zm5 0h3v1h-3zm5 0h3v1h-3zm5 0h3v1h-3zm-28 3h5v1h-5zm7 0h17v1H18zm19 0h7v1h-7z"/>
+    </symbol>
+  </defs>
+  <rect x="3" y="3" width="calc(100% - 6px)" height="calc(100% - 6px)" rx="13" fill="url(#sky)" stroke="#659fe4" stroke-opacity=".5"/>
+  <rect x="3" y="3" width="calc(100% - 6px)" height="calc(100% - 6px)" rx="13" fill="url(#dots)" mask="url(#mask)" opacity=".16"/>
+  <path class="external" d="M1 0h9v9M10 0 0 10" fill="none" stroke="var(--accent)" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <g class="wide">
+    <text class="tag" x="24" y="36">SIMD VISUALIZER</text>
+    <text class="name" x="23" y="69">PixelAssemblySIMD</text>
+    <text x="24" y="97">Step through SIMD code and<tspan x="24" dy="20">watch CPU registers change.</tspan></text>
+    <g class="sparkles" fill="var(--accent)" opacity=".75">
+      <use href="#sparkle" x="100%" transform="translate(-162 31)"/>
+      <use href="#sparkle" x="100%" transform="translate(-32 130)"/>
+    </g>
+    <use href="#art" class="art" x="100%" width="124" height="132" y="12" transform="translate(-153)"/>
+  </g>
+  <g class="compact" text-anchor="middle">
+    <use class="star" href="#sparkle" fill="var(--accent)" x="11%" y="42"/>
+    <use class="object" href="#art" x="50%" width="78" height="78" y="7" transform="translate(-39)"/>
+    <text class="name" x="50%" y="101">PixelAssemblySIMD</text>
+    <text x="50%" y="122">SIMD register<tspan x="50%" dy="16">visualizer</tspan></text>
+  </g>
+</svg>

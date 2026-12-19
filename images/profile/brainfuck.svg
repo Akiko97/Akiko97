@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="158" role="img" aria-labelledby="title description">
+  <title id="title">brainfuck</title>
+  <desc id="description">Interpret code or compile it with LLVM or Cranelift.</desc>
+  <style>
+    svg { --base: #ffece3; --glow: #ffc9bb; --accent: #a64339; --title: #142340; --text: #344360 }
+    @media (prefers-color-scheme: dark) {
+      svg { --base: #341f30; --glow: #512b3c; --accent: #ffa897; --title: #f7f9ff; --text: #d2dbed }
+    }
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; fill: var(--text); font-size: 14px }
+    .name { fill: var(--title); font-size: 21px; letter-spacing: -.55px; font-weight: 700 }
+    .tag { fill: var(--accent); font: bold 10.5px ui-monospace, Menlo, Consolas, monospace; letter-spacing: 1.15px }
+    .compact { display: none }
+    .external { transform: translate(calc(100% - 29px), 18px) }
+    @media (max-width: 364px) {
+      .name { font-size: 18px }
+      .tag { font-size: 10px }
+      .art { transform-origin: 100% 50%; transform: translateX(-118px) scale(.78) }
+      .wide { transform: translateX(-5px) }
+      .sparkles { display: none }
+      .wide text:not(.name,.tag) { font-size: 13px }
+    }
+    @media (max-width: 318px) {
+      .wide { display: none }
+      .compact { display: inline }
+      .name { font-size: clamp(10px, 8.3vw, 16px); letter-spacing: -.3px }
+      text { font-size: clamp(11px, 7.9vw, 13px) }
+    }
+    @media (max-width: 143px) {
+      .external { transform: translate(calc(100% - 20px), 14px) scale(.8) }
+      .compact .star { display: none }
+      .compact .object { transform-origin: 50% 46px; transform: translateX(-33px) scale(.85) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes blink { 50% { opacity: .2 } }
+      .signal { animation: blink 1.3s steps(1, end) infinite }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="100%" y2="35%">
+      <stop stop-color="var(--base)" offset="0"/>
+      <stop stop-color="var(--glow)" offset="1"/>
+    </linearGradient>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1" fill="var(--accent)"/>
+    </pattern>
+    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0" offset="20%"/><stop stop-color="white" offset="100%"/></linearGradient>
+    <mask id="mask"><rect width="100%" height="100%" fill="url(#fade)"/></mask>
+    <path id="sparkle" d="M4 0h2v3h1v1h3v2H7v1H6v3H4V7H3V6H0V4h3V3h1z"/>
+    <symbol id="art" viewBox="0 0 64 64" shape-rendering="crispEdges">
+    <path fill="#422b53" d="M7 7h49v3h4v42h-4v3H7v-3H4V10h3z"/>
+    <path fill="#ab6994" d="M8 9h47v3h3v39h-3v2H8v-2H6V12h2z"/>
+    <path fill="#ff9d98" d="M8 9h47v2h2v38h-2v2H8v-2H6V12h2z"/>
+    <path fill="#ffd7b3" d="M8 9h47v2H8zm-2 3h2v36H6z"/>
+    <path fill="#352d58" d="M9 18h46v30H9zM11 12h3v3h-3zm6 0h3v3h-3zm6 0h3v3h-3z"/>
+    <path fill="#fff3c4" d="M46 13h6v2h-6z"/>
+    <path fill="#172644" d="M11 20h42v25H11z"/>
+    <path fill="#3a4265" d="M11 20h42v2H13v23h-2z"/>
+    <path fill="#91f5de" d="M16 25h3v2h2v2h2v2h-2v2h-2v2h-3v-3h2v-1h2v-2h-2v-1h-2z"/>
+    <path fill="#ffbd96" d="M26 26h3v5h-3zm5-2h2v8h-2zm4 2h3v5h-3z"/>
+    <path class="signal" fill="#ffda9d" d="M41 31h7v3h-7z"/>
+    <path fill="#889ddb" d="M16 39h7v2h-7zm9 0h13v2H25zm15 0h4v2h-4z"/>
+    </symbol>
+  </defs>
+  <rect x="3" y="3" width="calc(100% - 6px)" height="calc(100% - 6px)" rx="13" fill="url(#sky)" stroke="#e18c89" stroke-opacity=".5"/>
+  <rect x="3" y="3" width="calc(100% - 6px)" height="calc(100% - 6px)" rx="13" fill="url(#dots)" mask="url(#mask)" opacity=".16"/>
+  <path class="external" d="M1 0h9v9M10 0 0 10" fill="none" stroke="var(--accent)" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <g class="wide">
+    <text class="tag" x="24" y="36">JIT COMPILER</text>
+    <text class="name" x="23" y="69">brainfuck</text>
+    <text x="24" y="97">Interpret code or compile it<tspan x="24" dy="20">with LLVM or Cranelift.</tspan></text>
+    <g class="sparkles" fill="var(--accent)" opacity=".75">
+      <use href="#sparkle" x="100%" transform="translate(-162 31)"/>
+      <use href="#sparkle" x="100%" transform="translate(-32 130)"/>
+    </g>
+    <use href="#art" class="art" x="100%" width="124" height="132" y="12" transform="translate(-153)"/>
+  </g>
+  <g class="compact" text-anchor="middle">
+    <use class="star" href="#sparkle" fill="var(--accent)" x="11%" y="42"/>
+    <use class="object" href="#art" x="50%" width="78" height="78" y="7" transform="translate(-39)"/>
+    <text class="name" x="50%" y="101">brainfuck</text>
+    <text x="50%" y="122">LLVM and<tspan x="50%" dy="16">Cranelift JIT</tspan></text>
+  </g>
+</svg>
